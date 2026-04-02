@@ -1,0 +1,10 @@
+{
+  "endpoint": "GET /api/stock/{product_id}",
+  "consumer": "OrderService",
+  "provider": "InventoryService",
+  "required_fields": ["productId", "quantityAvailable"],
+  "sample_response": {
+    "productId": "P1",
+    "quantityAvailable": 100
+  }
+}
